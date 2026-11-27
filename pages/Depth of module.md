@@ -21,4 +21,5 @@
 -
 -
 - Auslander–Buchsbaum. https://stacks.math.columbia.edu/tag/090U derived category?
+	- Application: Regular local rings are UFD
 - Serre's conditions.
