@@ -31,7 +31,7 @@
 	  :LOGBOOK:
 	  CLOCK: [2026-11-06 Fri 00:38:25]--[2026-11-06 Fri 00:38:25] =>  00:00:00
 	  :END:
-	-
+	- coursework due 11 Dec
 - ## Term 2
 - ## Y3
 - Fourier Analysis and Theory of Distributions - I. Krasovsky
