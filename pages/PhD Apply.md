@@ -1,11 +1,11 @@
 - [[SOP]]
 - [[Personal History Statement]]
 - ## Tier 1
-- NOW [[MIT - Dec 1]]
+- [[MIT - Dec 1]] done
   :LOGBOOK:
   CLOCK: [2026-11-29 Sun 08:20:10]
   :END:
-- [[UC Berkeley - Dec 1]] all sent
+- [[UC Berkeley - Dec 1]] done
 - [[UChicago - Dec 3]] all sent
 - ## Tier 2
 - ~~[[UPenn - Dec 8]]~~
