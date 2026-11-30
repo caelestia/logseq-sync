@@ -11,8 +11,9 @@
   $$t^2 = \frac xz + 1$$
   in the chart $z\neq0$.
 - This implies that $t$ is of the form $u/v$, where $u$, $v$ are homogeneous elements (and $\sqrt{(v)}=\sqrt{(z)}$).
-- By solving
+- We need to solve
   $$\begin{align*}
-  \frac xz = t^2-1 = \frac{u^2-v^2}{v^2} \\
-  \frac yz = t^3-t = \frac{}{}
+  \frac xz = t^2-1 = \frac{u^2-v^2}{v^2}, \\
+  \frac yz = t^3-t = \frac{u^3-uv^2}{v^3},
   \end{align*}$$
+- Clearly, one solution is given by $x = u^2v-v^3$, $y=u^3-uv^2$ and $z=v^3$. These are all homogeneous of degree $3$ in $k[u,v]$, thus we obtain a
