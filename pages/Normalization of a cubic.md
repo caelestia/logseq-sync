@@ -20,4 +20,4 @@
 - This is defined as follows: The $n$-th Veronese subring of a graded ring $A$ is
   $$A^{(n)} := \bigoplus_{d\geq0} A_{dn}.$$
 - We conclude by the following observation: $A^{(n)} \hookrightarrow A$ induces an isomorphism between $\Proj$ schemes.
-	- Proof. Clearly, any prime ideal that contains everything of degree $dn$, $d>0$, must contain the entire $A_+$.
+	- Proof. Clearly, any prime ideal that contains everything of degree $dn$, $d>0$, must contain the entire $A_+$. So we get the scheme map.
