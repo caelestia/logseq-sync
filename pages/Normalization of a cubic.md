@@ -7,4 +7,4 @@
   $$k[x,y]/(f) \hookrightarrow k[t].$$
 - Projective version. We want a description for the normalization of $\Proj k[x,y,z]/(F)$, where
   $$F = y^2z - x^2(x+z)$$
--
+- No need to change the substitution, we still put $t=y/x$.
