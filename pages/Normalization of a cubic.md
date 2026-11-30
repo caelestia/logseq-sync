@@ -16,4 +16,7 @@
   \frac xz = t^2-1 = \frac{u^2-v^2}{v^2}, \\
   \frac yz = t^3-t = \frac{u^3-uv^2}{v^3},
   \end{align*}$$
-- Clearly, one solution is given by $x = u^2v-v^3$, $y=u^3-uv^2$ and $z=v^3$. These are all homogeneous of degree $3$ in $k[u,v]$, thus we obtain a
+- Clearly, one solution is given by $x = u^2v-v^3$, $y=u^3-uv^2$ and $z=v^3$. These are all homogeneous of degree $3$ in $k[u,v]$, thus we obtain an injective graded map from $k[x,y,z]/(F)$ into the 3rd Veronese subring of $k[u,v]$.
+- This is defined as follows: The $n$-th Veronese subring of a graded ring $A$ is
+  $$A^{(n)} := \bigoplus_{d\geq0} A_{dn}.$$
+-
