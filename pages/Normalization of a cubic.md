@@ -2,4 +2,9 @@
 - Here, we compute the example of the normalization of the following nodal cubic:
   $$f = y^2 - x^2(x+1)$$
 - Integral closure. The equation can be written as $(y/x)^2=x+1$, which implies that $t:=y/x$ is in the integral closure of $k[x,y]/(f)$, and further observe that
-  $$x = $$
+  $$x = t^2-1,\quad y = tx = t^3-t.$$
+- This implies the normalization of the affine curve is given by
+  $$k[x,y]/(f) \hookrightarrow k[t].$$
+- Projective version. We want a description for the normalization of $\Proj k[x,y,z]/(F)$, where
+  $$F = y^2z - x^2(x+z)$$
+-
