@@ -10,4 +10,5 @@
 - No need to change the substitution, we still put $t=y/x$. Again
   $$t^2 = \frac xz + 1$$
   in the chart $z\neq0$.
+- This implies that $t$ is of the form $u/v$, where $u$, $v$ are homogeneous elements (and $\sqrt{(v)}=\sqrt{(z)}$).
 -
