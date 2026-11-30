@@ -1,1 +1,2 @@
-- We have
+- In general, we have a universal property and a direct construction of normalization from taking integral closure on affine charts.
+-
